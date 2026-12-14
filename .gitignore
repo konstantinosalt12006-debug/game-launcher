@@ -1,0 +1,9 @@
+# personal / generated - never commit
+Games/
+art/
+config.json
+catalog.json
+stats.json
+launcher.log
+__pycache__/
+*.pyc

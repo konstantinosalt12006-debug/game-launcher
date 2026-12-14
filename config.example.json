@@ -1,0 +1,15 @@
+{
+  "games_dir": "Games",
+  "steam_libraries": [],
+  "extra_games": [
+    {"name": "Example Game", "exe": "D:\\Games\\Example Game\\ExampleGame.exe"}
+  ],
+  "names": {
+    "tlauncher": "Minecraft",
+    "cyberpunk2077": "Cyberpunk 2077"
+  },
+  "art_ids": {
+    "Cyberpunk 2077": 1091500
+  },
+  "no_search": ["Fortnite"]
+}
